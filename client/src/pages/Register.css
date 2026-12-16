@@ -1,0 +1,274 @@
+.register-container {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #FAF8F4;
+}
+
+.register-left {
+  background: #65446E;
+  color: white;
+  padding: 45px 55px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.register-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.register-brand-icon {
+  background: rgba(255,255,255,0.15);
+  padding: 10px;
+  border-radius: 12px;
+  display: flex;
+}
+
+.register-art {
+  height: 250px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-art-circle {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  background: #EAE1F0;
+  color: #65446E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 25px rgba(255,255,255,0.07),
+              0 0 0 50px rgba(255,255,255,0.04);
+}
+
+.register-floating-card {
+  position: absolute;
+  top: 15px;
+  right: 0;
+  background: white;
+  color: #65446E;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.register-left-content h1 {
+  font-size: 39px;
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+
+.register-left-content p {
+  color: #E5D9E9;
+  line-height: 1.8;
+  font-size: 15px;
+  max-width: 440px;
+}
+
+.register-left-footer {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #D6C4DB;
+}
+
+.register-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 45px;
+  position: relative;
+}
+
+.register-form-wrapper {
+  width: 100%;
+  max-width: 410px;
+}
+
+.register-label {
+  color: #9877A0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.register-heading h2 {
+  font-size: 32px;
+  color: #302B32;
+  margin: 14px 0 9px;
+}
+
+.register-heading p {
+  color: #89818A;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.register-input-group {
+  margin-bottom: 20px;
+}
+
+.register-input-group label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #443B46;
+}
+
+.register-input-group input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #E5DEE7;
+  border-radius: 10px;
+  background: white;
+  font-size: 14px;
+  outline: none;
+  color: #302B32;
+}
+
+.register-input-group input:focus {
+  border-color: #9877A0;
+  box-shadow: 0 0 0 3px #EAE1F0;
+}
+
+.register-input-group input::placeholder {
+  color: #B5AEB7;
+}
+
+.register-input-group small {
+  display: block;
+  color: #A69BA9;
+  font-size: 11px;
+  margin-top: 7px;
+}
+
+.register-password-wrapper {
+  position: relative;
+}
+
+.register-password-wrapper input {
+  padding-right: 45px;
+}
+
+.register-password-toggle {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #938A96;
+  display: flex;
+  cursor: pointer;
+}
+
+.register-button {
+  width: 100%;
+  padding: 16px;
+  background: #65446E;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.register-button:hover {
+  background: #50345A;
+  transform: translateY(-2px);
+}
+
+.register-security {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #7C9B83;
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+.register-security p {
+  color: #817A84;
+}
+
+.register-login-text {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 13px;
+  color: #89818A;
+}
+
+.register-login-text a {
+  color: #65446E;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-right-footer {
+  position: absolute;
+  bottom: 20px;
+  color: #A69BA9;
+  font-size: 11px;
+}
+
+.register-mobile-brand {
+  display: none;
+}
+
+@media (max-width: 850px) {
+  .register-container {
+    grid-template-columns: 1fr;
+  }
+
+  .register-left {
+    display: none;
+  }
+
+  .register-right {
+    min-height: 100vh;
+    padding: 30px 22px;
+  }
+
+  .register-mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #65446E;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 45px;
+  }
+
+  .register-right-footer {
+    display: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .register-heading h2 {
+    font-size: 27px;
+  }
+}

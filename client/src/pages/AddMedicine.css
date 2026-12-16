@@ -1,0 +1,179 @@
+.add-medicine-page {
+    min-height: 100vh;
+    background: #FAF8F4;
+}
+
+.add-page-header {
+    height: 75px;
+    background: white;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee8ef;
+}
+
+.back-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #777078;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: #65446E;
+}
+
+.add-page-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #65446E;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.add-medicine-container {
+    max-width: 650px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.add-page-heading {
+    margin-bottom: 28px;
+}
+
+.add-page-heading span {
+    color: #987ba0;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.add-page-heading h1 {
+    color: #302B32;
+    font-size: 29px;
+    margin: 10px 0;
+}
+
+.add-page-heading p {
+    color: #918991;
+    font-size: 14px;
+}
+
+.medicine-form {
+    background: white;
+    padding: 32px;
+    border: 1px solid #eee8ef;
+    border-radius: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    color: #453C47;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #E7E0E8;
+    border-radius: 8px;
+    outline: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #302B32;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #987ba0;
+    box-shadow: 0 0 0 3px rgba(152, 123, 160, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.save-medicine-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #65446E;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.save-medicine-button:hover {
+    background: #503459;
+}
+
+.save-medicine-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.form-error {
+    padding: 12px 14px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background: #FCE8E6;
+    color: #B94C48;
+    border: 1px solid #F3D0CC;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.form-loading {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #65446E;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+@media (max-width: 500px) {
+    .add-page-header {
+        padding: 0 5%;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .medicine-form {
+        padding: 22px;
+    }
+
+    .add-page-heading h1 {
+        font-size: 25px;
+    }
+}

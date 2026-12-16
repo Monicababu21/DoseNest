@@ -1,0 +1,195 @@
+.history-page {
+    min-height: 100vh;
+    background: #FAF8F4;
+}
+
+.history-header {
+    height: 75px;
+    background: white;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee8ef;
+}
+
+.history-back {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #777078;
+    font-size: 14px;
+}
+
+.history-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #65446E;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.history-container {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.history-heading {
+    margin-bottom: 30px;
+}
+
+.history-heading span {
+    color: #987ba0;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.history-heading h1 {
+    font-size: 29px;
+    color: #302B32;
+    margin: 10px 0;
+}
+
+.history-heading p {
+    color: #918991;
+    font-size: 14px;
+}
+
+.history-card {
+    background: white;
+    border: 1px solid #eee8ef;
+    border-radius: 15px;
+    padding: 28px;
+}
+
+.history-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 25px;
+}
+
+.history-title-icon {
+    width: 43px;
+    height: 43px;
+    background: #EAE1F0;
+    color: #65446E;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.history-card-heading h2 {
+    font-size: 17px;
+    color: #302B32;
+    margin-bottom: 5px;
+}
+
+.history-card-heading p {
+    color: #918991;
+    font-size: 13px;
+}
+
+.history-empty {
+    text-align: center;
+    padding: 45px 15px;
+    color: #987ba0;
+}
+
+.history-empty h3 {
+    color: #302B32;
+    font-size: 17px;
+    margin: 15px 0 8px;
+}
+
+.history-empty p,
+.history-message {
+    color: #918991;
+    font-size: 13px;
+}
+
+.history-message {
+    text-align: center;
+    padding: 35px;
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.history-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px;
+    border: 1px solid #eee8ef;
+    border-radius: 12px;
+}
+
+.history-medicine-icon {
+    width: 45px;
+    height: 45px;
+    background: #EAE1F0;
+    color: #65446E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.history-medicine-details {
+    flex: 1;
+}
+
+.history-medicine-details h3 {
+    color: #302B32;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.history-medicine-details p {
+    color: #918991;
+    font-size: 13px;
+}
+
+.history-date,
+.history-time {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #918991;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.history-status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #F9E2DF;
+    color: #C45F56;
+}
+
+.history-status.taken {
+    background: #E4EEE5;
+    color: #64866B;
+}
+
+.history-status.missed {
+    background: #F9E2DF;
+    color: #C45F56;
+}
+
+@media (max-width: 650px) {
+    .history-item {
+        flex-wrap: wrap;
+    }
+}
