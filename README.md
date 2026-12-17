@@ -278,12 +278,12 @@ The API configuration was checked across the frontend service and page files. Th
 
 The authentication flow and protected routes were reviewed. Separate user accounts were tested to verify that one user could not access another user's medicines.
 
-## 12. Deployment
+## Live Demo
 
-- Frontend URL: To be added after deployment.
-- Backend URL: To be added after deployment.
-- Database: MongoDB Atlas.
+- **Frontend:** https://dose-nest.vercel.app
+- **Backend:** https://dosenest-backend.onrender.com
+- **GitHub Repository:** https://github.com/Monicababu21/DoseNest
 
-## 13. Conclusion
+## Conclusion
 
 DoseNest provides a simple way to organize daily medication schedules and monitor medicine-taking progress. It combines React, Node.js, Express.js, and MongoDB to provide a secure and user-friendly medicine reminder application.
