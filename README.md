@@ -96,7 +96,7 @@ DoseNest/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Monicababu21/DoseNest.git
 cd DoseNest
 ```
 
@@ -218,8 +218,8 @@ The dashboard refreshes automatically to update reminder statuses.
 
 A sample account can be used to test the application.
 
-- Email: Add your test account email.
-- Password: Add your test account password.
+- Email: arun@gmail.com
+- Password: 123456
 
 Use only a dedicated sample account. Do not publish personal credentials.
 
